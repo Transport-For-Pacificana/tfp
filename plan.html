@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan a trip | Transport for Pacificana</title>
+<meta name="description" content="Plan a trip on the Pacificana light rail and bus network.">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("pta-theme");if(!t&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.dataset.theme=t||"light"}catch(e){}</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-top"></div>
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Plan a trip</span></p>
+      <h1>Plan a trip</h1>
+      <p class="lede">Choose where you're starting and where you're going. We'll find the stops and the changes.</p>
+    </div>
+  </section>
+  <section class="band planner-band">
+    <div class="wrap">
+      <p class="sample-note" id="plan-sample" hidden>These routes are examples while the real network is being added.</p>
+      <form class="planner" data-planner="plan" autocomplete="off"></form>
+      <div class="trip" id="trip" aria-live="polite"></div>
+    </div>
+  </section>
+
+</main>
+<div id="site-foot"></div>
+<script src="../data.js"></script>
+<script src="../main.js"></script>
+</body>
+</html>

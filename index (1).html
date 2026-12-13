@@ -1,229 +1,60 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Burlington Railways | Minecraft Railway Info</title>
-  <meta name="description" content="Lines, stations, fleet and how to ride Burlington Railways, a fictional Minecraft railway.">
-  <meta name="theme-color" content="#45a039">
-  <link rel="icon" href="data:image/png;base64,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">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transport for Pacificana</title>
+<meta name="description" content="Transport for Pacificana owns CentroPacificana, which runs the light rail, buses and Pacific Express Rail in Pacificana, California, a Minecraft city.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("pta-theme");if(!t&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.dataset.theme=t||"light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-top"></div>
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Transport for Pacificana</h1>
+      <p class="lede">Transport for Pacificana owns the companies that run public transport in Pacificana, California, a Minecraft city.</p>
+    </div>
+  </section>
 
-  <nav class="rail" aria-label="Sections">
-    <a class="brand" href="#top"><span class="brand-logo" role="img" aria-label="Burlington Railways"></span></a>
-    <ol>
-      <li style="--i:0"><a href="#about">About</a></li>
-      <li style="--i:1"><a href="#community">Join</a></li>
-      <li style="--i:2"><a href="#map">Map</a></li>
-      <li style="--i:3"><a href="#lines">Lines</a></li>
-      <li style="--i:4"><a href="#stations">Stations</a></li>
-      <li style="--i:5"><a href="#fleet">Fleet</a></li>
-      <li style="--i:6"><a href="#news">News</a></li>
-      <li style="--i:7"><a href="#gallery">Gallery</a></li>
-      <li style="--i:8"><a href="#team">Team</a></li>
-      <li style="--i:9"><a href="#rules">Rules</a></li>
-      <li style="--i:10"><a href="#ride">How to ride</a></li>
-      <li style="--i:11"><a href="#jobs">Jobs</a></li>
-    </ol>
-  </nav>
-
-  <div class="page">
-    <main id="main">
-      <section id="top" class="hero">
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <h1>Catch a train in Minecraft.</h1>
-            <p class="hero-sub" id="hero-sub"></p>
-            <div class="hero-cta">
-              <a class="btn" href="#community">Join the server</a>
-              <a class="btn btn-line" href="#jobs">Apply for a job</a>
-            </div>
-          </div>
-          <div class="board" role="group" aria-label="Network status">
-            <div class="board-head">
-              <span>Network status</span>
-              <span class="status unknown" id="board-status"><i class="dot"></i><span id="board-status-text">Checking server...</span></span>
-            </div>
-            <ul class="board-rows" id="board-rows"></ul>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="sec">
-        <div class="wrap">
-          <h2>About the railway</h2>
-          <div class="about">
-            <p class="lead" id="about-text"></p>
-            <dl class="facts" id="facts"></dl>
-          </div>
-        </div>
-      </section>
-
-      <section id="community" class="sec">
-        <div class="wrap">
-          <h2>Join the server</h2>
-          <div class="join">
-            <div>
-              <h3>Minecraft server</h3>
-              <p class="muted" id="server-version"></p>
-              <div class="nameplate">
-                <span class="addr" id="server-address"></span>
-                <button class="btn btn-light btn-small" id="server-copy" type="button">Copy</button>
-              </div>
-              <p class="status unknown" id="server-status" aria-live="polite"><i class="dot"></i><span id="server-status-text">Checking server...</span></p>
-            </div>
-            <div>
-              <h3>Discord</h3>
-              <p class="muted" id="discord-counts">Get server details, news and help from staff.</p>
-              <a class="btn" id="discord-join" href="#community" target="_blank" rel="noopener">Join the Discord</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="map" class="sec">
-        <div class="wrap">
-          <h2>Network map</h2>
-          <div class="mapbox">
-            <svg viewBox="160 470 980 540" role="img" aria-label="Network map of Burlington Railways" class="netmap">
-          <style>
-            .d { fill:#bcbcb8; stroke:#888; stroke-width:3; }
-            .dl { font-family: Georgia, serif; font-weight:700; letter-spacing:3px; fill:#666; font-size:21px; }
-            .ln { fill:none; stroke-width:18; stroke-linecap:round; stroke-linejoin:round; }
-            .st { fill:#fff; stroke:#1d2229; stroke-width:6; }
-            .tl { fill:#fff; stroke-width:6; }
-            .lb { font-family: "Helvetica Neue", Arial, sans-serif; font-size:25px; fill:#fff; stroke:#1d2229; stroke-width:5; paint-order:stroke; stroke-linejoin:round; }
-          </style>
-          <rect class="d" x="170" y="478" width="312" height="524" rx="18"/>
-          <rect class="d" x="498" y="478" width="634" height="344" rx="18"/>
-          <rect class="d" x="498" y="838" width="634" height="64" rx="18"/>
-          <rect class="d" x="498" y="918" width="634" height="84" rx="18"/>
-          <text class="dl" x="256" y="710">CYANVILLE</text>
-          <text class="dl" x="795" y="662">BURLINGTON</text>
-          <text class="dl" x="799" y="888">MALIBOU</text>
-          <text class="dl" x="741" y="968">CENTRALIA</text>
-
-          <path class="ln" stroke="#b32b26" d="M526 588 V800 H310"/>
-          <path class="ln" stroke="#1a9a9a" d="M546 588 V868"/>
-          <path class="ln" stroke="#45a039" d="M566 588 V940"/>
-
-          <rect class="st" x="514" y="578" width="44" height="22" rx="11"/>
-          <rect class="st" x="514" y="648" width="64" height="22" rx="11"/>
-          <rect class="st" x="514" y="718" width="64" height="22" rx="11"/>
-          <rect class="st" x="514" y="788" width="64" height="22" rx="11"/>
-          <rect class="st" x="534" y="858" width="44" height="22" rx="11"/>
-          <circle class="tl" cx="566" cy="588" r="10" stroke="#45a039"/>
-          <circle class="tl" cx="566" cy="940" r="10" stroke="#45a039"/>
-          <circle class="tl" cx="310" cy="800" r="10" stroke="#b32b26"/>
-          <circle class="tl" cx="390" cy="800" r="10" stroke="#b32b26"/>
-          <circle class="tl" cx="470" cy="800" r="10" stroke="#b32b26"/>
-
-          <text class="lb" x="583" y="563">Station 10</text>
-          <text class="lb" x="583" y="596">Burlington Union</text>
-          <text class="lb" x="591" y="667">Grant Ave</text>
-          <text class="lb" x="591" y="737">Centralia Street</text>
-          <text class="lb" x="591" y="807">Metrodome Plaza</text>
-          <text class="lb" x="591" y="876">Malibou</text>
-          <text class="lb" x="591" y="946">Centralia</text>
-          <text class="lb" x="187" y="773">Cyanville Street</text>
-          <text class="lb" x="165" y="805">Llama Ave</text>
-          <text class="lb" x="288" y="837">Lincoln Street</text>
-        </svg>
-            <ul class="legend" id="legend"></ul>
-          </div>
-        </div>
-      </section>
-
-      <section id="lines" class="sec">
-        <div class="wrap">
-          <h2>Lines</h2>
-          <div class="lines" id="lines-list"></div>
-        </div>
-      </section>
-
-      <section id="stations" class="sec">
-        <div class="wrap">
-          <h2>Stations</h2>
-          <input id="station-filter" class="finder" type="search" placeholder="Search by station, line or district" aria-label="Search stations">
-          <div class="tablebox">
-            <table>
-              <thead><tr><th>Station</th><th>Lines</th><th>District</th><th>Notes</th></tr></thead>
-              <tbody id="stations-body"></tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      <section id="fleet" class="sec">
-        <div class="wrap">
-          <h2>Fleet</h2>
-          <div class="fleet" id="fleet-list"></div>
-        </div>
-      </section>
-
-      <section id="news" class="sec">
-        <div class="wrap">
-          <h2>News and history</h2>
-          <ol class="news" id="news-list"></ol>
-        </div>
-      </section>
-
-      <section id="gallery" class="sec">
-        <div class="wrap">
-          <h2>Gallery</h2>
-          <div class="gallery" id="gallery-list"></div>
-        </div>
-      </section>
-
-      <section id="team" class="sec">
-        <div class="wrap">
-          <h2>Team</h2>
-          <div class="team" id="team-list"></div>
-        </div>
-      </section>
-
-      <section id="rules" class="sec">
-        <div class="wrap">
-          <h2>Rules</h2>
-          <ul class="rules" id="rules-list"></ul>
-        </div>
-      </section>
-
-      <section id="ride" class="sec">
-        <div class="wrap">
-          <h2>How to ride</h2>
-          <ol class="ride" id="ride-steps"></ol>
-        </div>
-      </section>
-
-      <section id="jobs" class="sec band">
-        <div class="wrap jobs">
-          <div>
-            <h2>Work for the railway</h2>
-            <p class="lead" id="jobs-intro"></p>
-            <ul class="roles" id="jobs-list"></ul>
-            <a class="btn btn-light btn-big" id="jobs-apply" href="#jobs" target="_blank" rel="noopener">Apply now</a>
-          </div>
-          <video class="ad" controls preload="none" playsinline poster="br-ad-poster.jpg">
-            <source src="br-ad.mp4" type="video/mp4">
-            Your browser can't play this video.
-          </video>
-        </div>
-      </section>
-    </main>
-
-    <footer class="foot">
-      <div class="wrap">
-        <div class="foot-logo" role="img" aria-label="Burlington Railways"></div>
-        <p>Burlington Railways is a fictional railway in Minecraft. It is not affiliated with Mojang, Microsoft or any real railroad.</p>
+  <section class="band">
+    <div class="wrap">
+      <div class="newhere">
+        <div><h2>CentroPacificana</h2>
+          <p class="lede">CentroPacificana runs the light rail, the buses and Pacific Express Rail, and will run the metro when it opens. Its services are sold to it by Transport for Pacificana.</p>
+          <a class="btn" href="network/index.html">Go to CentroPacificana</a></div>
+        <div><h2>Transport for Pacificana</h2>
+          <p class="lede">Transport for Pacificana is the parent body. It owns CentroPacificana and sets how public transport in the city is organised.</p>
+          <a class="btn btn-line" href="network/about.html">About us</a></div>
       </div>
-    </footer>
-  </div>
+    </div>
+  </section>
 
-  <script src="data.js"></script>
-  <script src="main.js"></script>
+  <section class="band alt">
+    <div class="wrap">
+      <h2>Explore the network</h2>
+      <ul class="tiles">
+        <li style="--c:#3ab3da"><a class="tile" href="network/plan.html"><span class="t-name">Plan a trip</span><span class="t-text">Find your stops and changes between any two stations.</span><span class="t-more">Open the planner</span></a></li>
+        <li style="--c:#3ab3da"><a class="tile" href="network/map.html"><span class="t-name">Network map</span><span class="t-text">See every light rail and bus route on one map.</span><span class="t-more">View the map</span></a></li>
+        <li style="--c:#3ab3da"><a class="tile" href="network/services.html"><span class="t-name">Services</span><span class="t-text">Every route, with its stops in order.</span><span class="t-more">View services</span></a></li>
+        <li style="--c:#e0a02a"><a class="tile" href="network/alerts.html"><span class="t-name">Service alerts</span><span class="t-text">Delays, closures and other news for each service.</span><span class="t-more">See alerts</span></a></li>
+        <li style="--c:#8932b8"><a class="tile" href="network/regional.html"><span class="t-name">Regional Rail</span><span class="t-text">Pacific Express Rail, out to the coast and the hills.</span><span class="t-more">Regional Rail</span></a></li>
+        <li style="--c:#1e9fa0"><a class="tile" href="network/ride.html"><span class="t-name">How to ride</span><span class="t-text">Join the server and take your first trip.</span><span class="t-more">Read the guide</span></a></li>
+        <li style="--c:#5b6ee1"><a class="tile" href="network/news.html"><span class="t-name">News</span><span class="t-text">The latest from across the network.</span><span class="t-more">Read the news</span></a></li>
+        <li style="--c:#7a8a99"><a class="tile" href="network/jobs.html"><span class="t-name">Jobs</span><span class="t-text">Work with CentroPacificana.</span><span class="t-more">See jobs</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+<div id="site-foot"></div>
+<script src="data.js"></script>
+<script src="main.js"></script>
 </body>
 </html>

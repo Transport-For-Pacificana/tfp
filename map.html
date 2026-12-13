@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Network map | Transport for Pacificana</title>
+<meta name="description" content="The Pacificana light rail and bus network map.">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("pta-theme");if(!t&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.dataset.theme=t||"light"}catch(e){}</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-top"></div>
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Map</span></p>
+      <h1>Network map</h1>
+      <p class="lede">Drag to move around, or use the buttons to zoom. Open the full size map to see every stop.</p>
+    </div>
+  </section>
+  <section class="band alt">
+    <div class="wrap">
+      <div class="mapv" id="mapv" hidden>
+        <div class="mapv-bar">
+          <button type="button" id="mz-in">Zoom in</button>
+          <button type="button" id="mz-out">Zoom out</button>
+          <button type="button" id="mz-fit">Fit to screen</button>
+          <a id="mz-open" href="#" target="_blank" rel="noopener">Open full size</a>
+        </div>
+        <div class="mapv-view" id="mapv-view" tabindex="0" role="region" aria-label="Network map. Drag or scroll to move around.">
+          <img id="mapv-img" alt="">
+        </div>
+      </div>
+      <p class="empty" id="map-empty">The network map is coming soon.</p>
+    </div>
+  </section>
+
+</main>
+<div id="site-foot"></div>
+<script src="../data.js"></script>
+<script src="../main.js"></script>
+</body>
+</html>
