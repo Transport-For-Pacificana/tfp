@@ -5,7 +5,7 @@
   const set = (id, html) => { const e = $(id); if (e) e.innerHTML = html; return e; };
   const inNet = location.pathname.includes("/network/");
   const B = inNet ? "" : "network/"; // prefix for transit pages
-  const R = inNet ? "../" : "";      // prefix for shared files
+  const R = "";                      // shared files are copied into each folder
   const address = SITE.server.address || "";
   const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const page = (location.pathname.split("/").pop() || "index.html").toLowerCase();
@@ -43,7 +43,7 @@
         <p>Transport for Pacificana is a fictional organization in Minecraft. It is not affiliated with Mojang, Microsoft, or any real transit agency.</p></div>
       <nav aria-label="Travel"><p class="foot-h">Travel</p><a href="${B}plan.html">Plan a trip</a><a href="${B}map.html">Network map</a><a href="${B}services.html">Services</a><a href="${B}alerts.html">Service alerts</a></nav>
       <nav aria-label="Riding"><p class="foot-h">Riding</p><a href="${B}regional.html">Regional Rail</a><a href="${B}ride.html">How to ride</a><a href="${B}ride.html#rules">Rules</a></nav>
-      <nav aria-label="Transport for Pacificana"><p class="foot-h">Transport for Pacificana</p><a href="${R}index.html">Home</a><a href="${B}about.html">About</a><a href="${B}news.html">News</a><a href="${B}gallery.html">Gallery</a><a href="${B}jobs.html">Jobs</a></nav>
+      <nav aria-label="Transport for Pacificana"><p class="foot-h">Transport for Pacificana</p><a href="${inNet ? "../" : ""}index.html">Home</a><a href="${B}about.html">About</a><a href="${B}news.html">News</a><a href="${B}gallery.html">Gallery</a><a href="${B}jobs.html">Jobs</a></nav>
       <div class="foot-join"><p class="foot-h">Join the server</p><p class="foot-addr">Join with the Pacificana modpack</p><p class="foot-ver">Minecraft ${esc(SITE.server.version)}</p><a class="more" href="${esc(SITE.discord.invite)}" target="_blank" rel="noopener">Join the Discord</a></div>
     </div></footer>`;
   const mb = $("menu-btn");
